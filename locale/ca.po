@@ -77,3 +77,15 @@ msgstr "Propietari"
 msgctxt "view:asset:"
 msgid "Owners"
 msgstr "Titulars"
+
+msgctxt "field:asset,current_asset_owner:"
+msgid "Current Asset Owner"
+msgstr "Propietari actual de l'actiu"
+
+msgctxt "field:asset.owner,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "model:ir.rule.group,name:rule_group_asset"
+msgid "Asset Group Company Rule"
+msgstr "Regla de grups d'actius per empresa"
